@@ -1,6 +1,6 @@
 {
-  "name": "NIPA MAIL",
-  "description": "An advanced, high-fidelity Gmail client powered by Nipa AI that analyzes incoming emails and generates 100% logically structured smart replies with reasoning explanations.",
+  "name": "Virus",
+  "description": "An offline-first companion app featuring world information, gaming data, note-taking, and quick messaging tools with a modern Material design.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

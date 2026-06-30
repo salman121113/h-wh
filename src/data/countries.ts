@@ -1,0 +1,32 @@
+import { Country } from '../types';
+
+export const countries: Country[] = [
+  { name: "Afghanistan", capital: "Kabul", currency: "Afghani", population: "40.1 Million", continent: "Asia", flag: "🇦🇫" },
+  { name: "Albania", capital: "Tirana", currency: "Lek", population: "2.8 Million", continent: "Europe", flag: "🇦🇱" },
+  { name: "Algeria", capital: "Algiers", currency: "Dinar", population: "44.6 Million", continent: "Africa", flag: "🇩🇿" },
+  { name: "Argentina", capital: "Buenos Aires", currency: "Peso", population: "45.8 Million", continent: "South America", flag: "🇦🇷" },
+  { name: "Australia", capital: "Canberra", currency: "Dollar", population: "25.7 Million", continent: "Oceania", flag: "🇦🇺" },
+  { name: "Bangladesh", capital: "Dhaka", currency: "Taka", population: "166.3 Million", continent: "Asia", flag: "🇧🇩" },
+  { name: "Brazil", capital: "Brasilia", currency: "Real", population: "214.3 Million", continent: "South America", flag: "🇧🇷" },
+  { name: "Canada", capital: "Ottawa", currency: "Dollar", population: "38.2 Million", continent: "North America", flag: "🇨🇦" },
+  { name: "China", capital: "Beijing", currency: "Yuan", population: "1.4 Billion", continent: "Asia", flag: "🇨🇳" },
+  { name: "Egypt", capital: "Cairo", currency: "Pound", population: "109.3 Million", continent: "Africa", flag: "🇪🇬" },
+  { name: "France", capital: "Paris", currency: "Euro", population: "67.5 Million", continent: "Europe", flag: "🇫🇷" },
+  { name: "Germany", capital: "Berlin", currency: "Euro", population: "83.2 Million", continent: "Europe", flag: "🇩🇪" },
+  { name: "India", capital: "New Delhi", currency: "Rupee", population: "1.4 Billion", continent: "Asia", flag: "🇮🇳" },
+  { name: "Indonesia", capital: "Jakarta", currency: "Rupiah", population: "273.8 Million", continent: "Asia", flag: "🇮🇩" },
+  { name: "Italy", capital: "Rome", currency: "Euro", population: "59.1 Million", continent: "Europe", flag: "🇮🇹" },
+  { name: "Japan", capital: "Tokyo", currency: "Yen", population: "125.7 Million", continent: "Asia", flag: "🇯🇵" },
+  { name: "Mexico", capital: "Mexico City", currency: "Peso", population: "126.7 Million", continent: "North America", flag: "🇲🇽" },
+  { name: "Nigeria", capital: "Abuja", currency: "Naira", population: "211.4 Million", continent: "Africa", flag: "🇳🇬" },
+  { name: "Pakistan", capital: "Islamabad", currency: "Rupee", population: "231.4 Million", continent: "Asia", flag: "🇵🇰" },
+  { name: "Russia", capital: "Moscow", currency: "Ruble", population: "144.1 Million", continent: "Europe/Asia", flag: "🇷🇺" },
+  { name: "Saudi Arabia", capital: "Riyadh", currency: "Riyal", population: "35.3 Million", continent: "Asia", flag: "🇸🇦" },
+  { name: "South Africa", capital: "Pretoria", currency: "Rand", population: "60.1 Million", continent: "Africa", flag: "🇿🇦" },
+  { name: "South Korea", capital: "Seoul", currency: "Won", population: "51.7 Million", continent: "Asia", flag: "🇰🇷" },
+  { name: "Spain", capital: "Madrid", currency: "Euro", population: "47.4 Million", continent: "Europe", flag: "🇪🇸" },
+  { name: "Turkey", capital: "Ankara", currency: "Lira", population: "84.7 Million", continent: "Europe/Asia", flag: "🇹🇷" },
+  { name: "United Kingdom", capital: "London", currency: "Pound", population: "67.3 Million", continent: "Europe", flag: "🇬🇧" },
+  { name: "United States", capital: "Washington D.C.", currency: "Dollar", population: "332.4 Million", continent: "North America", flag: "🇺🇸" },
+  { name: "Vietnam", capital: "Hanoi", currency: "Dong", population: "98.2 Million", continent: "Asia", flag: "🇻🇳" }
+];
